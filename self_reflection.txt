@@ -1,0 +1,48 @@
+Kas ir programma? Kā tu to izskaidrotu cilvēkam, kurš nekad nav programmējis? 
+Programma ir algoritmisks vienādojums noteiktā sintaksē, kuras mērķis ir veikt darbības uz datora pēc tam, kad tās tiek pārveidotas mašīnas lasīšanas kodā. 
+
+Kas ir algoritms? Kā tas atšķiras no vienkāršas instrukcijas? 
+Abiem mērķis ir vienāds - aprakstīt situāciju. Instrukcijas ir brīvā tekstā. Algoritms tiek būvēts no 3x sastāvdaļām - sākums un beigas, darbība un izvēle.   
+
+Kādas trīs īpašības padara algoritmu derīgu (valid)? Pastāsti katru saviem vārdiem un dod piemēru, kas šo īpašību pārkāpj. 
+Pašlaik nevarēšu komentēt.
+
+Ko nozīmē “secīga izpilde” (sequential execution)? Kāpēc datoram ir svarīgi, kādā secībā soļi tiek izpildīti? 
+Darbības tiek izpildītas secīgi kā programma ir to paredzējusi. Pieņemot, ka ir vienādas prioritātes darbības, tad tās var notikt vai nu ievadīšanas secībā vai pretēji tam. Tas ir atkarīgs no valodas interpretācijas principa. Es vēlos palabot. Datoram nav svarīgi secība. Mums programmētajiem tā ir svarīgi, lai programma darbotos paredzami.  
+
+
+Izskaidro modeli “ievade → apstrāde → izvade” ar vienu konkrētu piemēru no ikdienas vai no sava mājasdarba. 
+Lietotājs ievada e-pastu -> tas e-pasts tiek validēts -> tiek attēlota kļūda vai turpinās paredzētā plūsma ar jauniem skatiem
+
+
+Kas ir interpretators (interpreter) un ko tas dara ar tavu Python kodu? 
+Starpnieks starp python sintaksi, ko saprot programmētājs, lai pārveidotu to mašīnai vairāk saprotamai sintaksei. 
+
+Kāda ir procesora (CPU) un atmiņas (memory) loma programmas izpildē? Izskaidro vienkāršoti, saviem vārdiem. 
+Procesors veic darbības, atmiņa ietver sevī vērtības, ar kurām notiek darbības.
+
+Kas notiek, ja tavā kodā ir sintakses kļūda? Kāpēc programma netiek izpildīta pat daļēji? 
+Programmēšana ir precīza valoda. Ja nav tas paredzēts sintaksē un darbībā, tas vienkārši nedarbosies.
+
+Praktiskie darbi 
+
+Vai Python ir veiksmīgi uzstādīts tavā datorā? Kādu Python versiju parāda python --version? 
+Jā. Mājasdarbā ir ekrāna šāviņš kā prasīts kā pierādījums.
+
+Vai tu spēj palaist kodu no termināļa vai IDE? Apraksti, kā tu to dari — kādus soļus veic.  
+Jā, varu. Darbojos ar CMD termināli. Lai palaistu skripta failu lietoju šādu komandu: py hello.py(skripta faila nosaukums). 
+
+Vai tu spēj izveidot .py failu un to izpildīt? Kas notiek, ja mēģini palaist failu, kura nav? 
+Skatīt augstāk. Ja tiek dota komanda uz failu, kura nav, tad uzrādās kļūda “No such file or directory”.
+
+Vai tu uzrakstīji un palaidi savu “Hello, world!” programmu? Kas tieši parādījās ekrānā? 
+Palaidu skriptu. Terminālā parādījās: Hello from VS Code.
+
+Vai tu veiksmīgi nomainīji izvades tekstu? Ko tu mainīji un kāds bija rezultāts? 
+Jā. Darbojas kā paradzēts. Mainās uz izmainīto tekstu.
+
+Kāpēc programmētājam ir jābūt precīzam katrā instrukcijā? Ko dators nevar “uzminēt”? 
+Dators izpilda, ko liek. Programmēšanas valoda ir tikai interpretāciju mums lietotājiem, lai dotu tālāk komandas, kuras tiek pārveidotas uz mašīnkodu. Kods netiek izveidots ņemot visu vērā, datoram tas neko nemaina, bet rezultāts nebūs vēlams, jo tiek sagaidīts kas cits, kas netika aprakstīts ar pieejamiem līdzekļiem. 
+
+Kāpēc precizitāte ir svarīga programmās? Apraksti vienu situāciju, kur neliela neprecizitāte varētu radīt lielu problēmu. 
+Atbildēšu ar piemēru. NASA agrāk darbojās gan ar imperiālo, gan ar metrisko sistēmu. Bija viens kosmosa kuģis, kas palaidās neveiksmīgi. Atskatoties uz kļūdām, problēma bija tajā, ka bija neprecizitātes tieši ar mērvienībām. Bija dārgi un bīstami. Tas pats princips paliek arī ikdienā. Programmas mērķis ir uzsūtīt 1x preci, bet kļūdas pēc uzsūta 2000x vienības. 
