@@ -1,0 +1,79 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36" version="29.6.0">
+  <diagram name="Page-1" id="grlOmqxv_GzEIg-l1p-a">
+    <mxGraphModel dx="786" dy="497" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="n_HvjU97R27_1ovM8eO2-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 18px;&quot; face=&quot;Times New Roman&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW79721611 BCX0&quot; data-ccp-parastyle=&quot;First Paragraph&quot; style=&quot;-webkit-user-drag: none; -webkit-tap-highlight-color: transparent; margin: 0px; padding: 0px; user-select: text; font-variant-ligatures: none; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;sviestmaizes&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW79721611 BCX0&quot; data-ccp-parastyle=&quot;First Paragraph&quot; style=&quot;-webkit-user-drag: none; -webkit-tap-highlight-color: transparent; margin: 0px; padding: 0px; user-select: text; font-variant-ligatures: none; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW79721611 BCX0&quot; data-ccp-parastyle=&quot;First Paragraph&quot; style=&quot;-webkit-user-drag: none; -webkit-tap-highlight-color: transparent; margin: 0px; padding: 0px; user-select: text; font-variant-ligatures: none; text-align: left; background-color: rgb(255, 255, 255);&quot;&gt;pagatavošana&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="320" x="240" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-14" edge="1" parent="1" source="n_HvjU97R27_1ovM8eO2-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="n_HvjU97R27_1ovM8eO2-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Ir vēlme apēst sviestmaizi" vertex="1">
+          <mxGeometry height="80" width="120" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-18" edge="1" parent="1" source="n_HvjU97R27_1ovM8eO2-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="n_HvjU97R27_1ovM8eO2-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-13" parent="1" style="whiteSpace=wrap;html=1;fontStyle=2" value="Sagatavo maizi" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-20" edge="1" parent="1" source="n_HvjU97R27_1ovM8eO2-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="n_HvjU97R27_1ovM8eO2-19" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-22" edge="1" parent="1" source="n_HvjU97R27_1ovM8eO2-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="n_HvjU97R27_1ovM8eO2-21" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-17" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontStyle=2;" value="Grauzdēt" vertex="1">
+          <mxGeometry height="80" width="80" x="420" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-26" edge="1" parent="1" source="n_HvjU97R27_1ovM8eO2-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="n_HvjU97R27_1ovM8eO2-25" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-19" parent="1" style="whiteSpace=wrap;html=1;fontStyle=2;" value="Grauzdē maizi" vertex="1">
+          <mxGeometry height="60" width="120" x="560" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-27" edge="1" parent="1" source="n_HvjU97R27_1ovM8eO2-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="n_HvjU97R27_1ovM8eO2-25" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-21" parent="1" style="whiteSpace=wrap;html=1;fontStyle=2;" value="Neveic papildus darbības ar maizi" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Jā&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="500" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font face=&quot;Times New Roman&quot;&gt;Nē&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="460" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-29" edge="1" parent="1" source="n_HvjU97R27_1ovM8eO2-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="n_HvjU97R27_1ovM8eO2-28" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-25" parent="1" style="whiteSpace=wrap;html=1;fontStyle=2;" value="Sagatavo gaļu, sieru un dārzeņus(sagriez šķēlēs)&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="560" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-33" edge="1" parent="1" source="n_HvjU97R27_1ovM8eO2-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="n_HvjU97R27_1ovM8eO2-32" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-28" parent="1" style="whiteSpace=wrap;html=1;fontStyle=2;" value="Iesmērē maizi ar smērvielu" vertex="1">
+          <mxGeometry height="60" width="120" x="707" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-37" edge="1" parent="1" source="n_HvjU97R27_1ovM8eO2-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="n_HvjU97R27_1ovM8eO2-36" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-32" parent="1" style="whiteSpace=wrap;html=1;fontStyle=2;" value="Sarindo piedevas starp maizes šķēlēm" vertex="1">
+          <mxGeometry height="60" width="120" x="707" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-39" edge="1" parent="1" source="n_HvjU97R27_1ovM8eO2-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="n_HvjU97R27_1ovM8eO2-38" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-36" parent="1" style="whiteSpace=wrap;html=1;fontStyle=2;" value="Saspied sviestmaizi un pārgriez to uz pusēm" vertex="1">
+          <mxGeometry height="60" width="120" x="507" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="n_HvjU97R27_1ovM8eO2-38" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Sviestmaize ir pagatavota" vertex="1">
+          <mxGeometry height="80" width="120" x="350" y="420" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

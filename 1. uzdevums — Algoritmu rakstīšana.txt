@@ -1,0 +1,28 @@
+1. uzdevums — Algoritmu rakstīšana vienkāršā valodā 
+
+Izvēlies divas ikdienas darbības — pieslēgšanās e-pastam un kafijas iegāde. Katrai no tām apraksti procesu saviem vārdiem, pēc tam pārveido aprakstu skaidros, numurētos soļos. Padomā — kas notiek vispirms, kādus lēmumus tu pieņem pa ceļam, un kad process beidzas. 
+
+1.1. Pieslēgšanās e-pastam - vispārīgs piemērs.
+1) Atver e-pasta interneta saiti.
+2) Starp pogām pieslēgties vai veidot jaunu e-pasta kontu, izvēlies pieslēgties.
+3) Ievadi savu e-pastu un spied pogu tālāk.
+4) Ievadi paroli un spied pogu tālāk.
+5) Ja nav 2 soļu autentifikācija, tad vajadzētu nonākt uz ienākošu ziņu skatu un faktiski esi pieslēdzies.
+6) Ja ir 2 soļu autentifikācijā, tad izvēlies autentifikācijas veidu ar telefona starpniecību.
+7) Ievadi savas autentifikācijas mobilo tālruņa numuru un spied pogu sūtīt.
+8) Uz telefonu saņemto kodu ievadi telefona autentifikācijas koda skatā un spied pogu tālāk.
+9) Ja esi ievadījis kodu pareizi, tad vajadzētu nonākt uz ienākošu ziņu skatu un faktiski esi pieslēdzies.
+10) Ja nesanāk, tad pārbaudi, ka esi ievadījis pareizi kodu un mēģini vēlreiz. 
+
+1.2.  Kafijas iegāde
+
+Situācijas apraksts: 
+Tu atrodies lielveikalā un vēlies iegādāties karstu kafiju.
+1) Atrodi tuvāko kafejnīcu.
+2) Izvēlies sev tīkamāko kafiju un trauku, no kura gribēsi patērēt to.
+3) Izvēle ir karsta melna kafija līdzi.
+4) Ieņem rindu uz kafijas ieģādi.
+5) Sagaidi savu kāŗtu rindā. 
+6) Izsaki savu vēlmi par kafiju pārdevējam/ai un veic apmaksu, un papildus instrukcijas, ja nepieciešams.
+7) Atbrīvo rindu un gaidi savu dzērienu.
+8) Kad dzirdi savu pasūtījumu, saņem to un esi izpildījis darbības, lai iegādātos kafiju. 

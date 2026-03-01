@@ -1,0 +1,19 @@
+Sviestamizes pagatavošanas pseido kods. 
+
+START - vēlme apēst sviestmaizi
+
+    Sagatavo maizi
+
+    IF grauzdēt = JĀ THEN
+        Grauzdē maizi
+    ELSE
+        Neveic papildus darbības ar maizi
+    ENDIF
+
+    Sagatavo gaļu, sieru un dārzeņus
+    Iesmērē maizi ar smērvielu
+    Sarindo piedevas starp maizes šķēlēm
+    Saspied sviestmaizi
+    Pārgriez sviestmaizi uz pusēm
+
+    IZVADĪT "Sviestmaize ir pagatavota"
